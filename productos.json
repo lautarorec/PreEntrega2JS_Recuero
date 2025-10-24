@@ -1,0 +1,19 @@
+{
+  "mates": [
+    {"id": 1, "modelo": "Mate acero inox.", "precio": 13000, "marca": "Stanley", "color": "Rojo"},
+    {"id": 2, "modelo": "Mate acero inox.", "precio": 11000, "marca": "Stanley", "color": "Verde"},
+    {"id": 3, "modelo": "Mate acero inox.", "precio": 10000, "marca": "Stanley", "color": "Blanco"},
+    {"id": 4, "modelo": "Mate acero inox.", "precio": 10000, "marca": "Stanley", "color": "Negro"},
+    {"id": 5, "modelo": "Mate calabaza", "precio": 9000, "marca": "Particular", "color": "Madera"}
+  ],
+  "vasos": [
+    {"id": 1, "modelo": "Vaso térmico", "precio": 22000, "marca": "Stanley", "color": "Naranja"},
+    {"id": 2, "modelo": "Vaso térmico", "precio": 20000, "marca": "Stanley", "color": "Negro"},
+    {"id": 3, "modelo": "Vaso acero inox.", "precio": 16000, "marca": "Otro", "color": "Rojo"}
+  ],
+  "termos": [
+    {"id": 1, "modelo": "Termo con manija", "precio": 25000, "marca": "Stanley", "color": "Negro"},
+    {"id": 2, "modelo": "Termo con manija", "precio": 26000, "marca": "Stanley", "color": "Verde"},
+    {"id": 3, "modelo": "Termo sin manija", "precio": 23000, "marca": "Stanley", "color": "Gris"}
+  ]
+}
